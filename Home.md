@@ -15,3 +15,10 @@ NOTE: You can also manually change the properties of the UIIMageView Object thro
 To push remote updates to already released apps. 
 
 To insert an IB Outlet from the Main Storyboard file to the code file, ViewController.swfit, select the UI Object, hold control button and drag to the code file by opening the assistant editor next to the Main ViewController. 
+
+
+## About Contraints [July 27, 2023] 
+
+### Alignment
+
+### Pinning  
