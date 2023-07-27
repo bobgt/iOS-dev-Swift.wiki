@@ -29,6 +29,10 @@ In the video, the iPhone orientation changes from Portrait to Landscape. But the
 To solve this orientation adjustment, use various constraints available in Xcode to make the app flexible, to adapt to different orientations without breaking the view. 
 
 
+### Pinning  
+![Adding Constraints](https://github.com/bobgt/iOS-dev-Swift/assets/36563110/d2119210-8265-4602-b97e-7e24f76c0365)
+
+
+
 ### Alignment
 
-### Pinning  
