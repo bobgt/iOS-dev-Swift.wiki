@@ -36,3 +36,5 @@ To solve this orientation adjustment, use various constraints available in Xcode
 
 ### Alignment
 
+### Aug 11 Learning and Notes
+
